@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0070-climbing-stairs) |
+| [0258-add-digits](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0509-fibonacci-number) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0844-backspace-string-compare) |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0258-add-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Lalitsaraswat001/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Shortest Path
 |  |
