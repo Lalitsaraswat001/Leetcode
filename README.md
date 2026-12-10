@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0127-word-ladder) |
 | [0169-majority-element](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0268-missing-number) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0058-length-of-last-word) |
+| [0127-word-ladder](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0392-is-subsequence) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0127-word-ladder](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0743-network-delay-time) |
@@ -404,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0175-combine-two-tables) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
