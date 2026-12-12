@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0338-counting-bits](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/Lalitsaraswat001/Leetcode/tree/master/0338-counting-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Lalitsaraswat001/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
 |  |
